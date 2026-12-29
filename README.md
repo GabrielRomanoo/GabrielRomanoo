@@ -1,54 +1,29 @@
-<h2 align = "left"> Olá, eu sou o Gabriel Romano 👋 </h2> 
+## Hi, I'm Gabriel Romano 👋
 
-### Desenvolvedor Java, Curioso e Músico 🎸
+**Senior Software Engineer | Java, Spring Boot, Kafka, Angular | AI Engineering**
 
-<br>
+I build microservices, APIs and critical integrations for the financial industry, and I lead an AI initiative focused on bringing coding agents into the software development lifecycle.
 
-### Sobre Mim:
+- 💻 Senior Software Engineer at **Evertec**, working on Funds and Investments
+- 🤖 AI-assisted engineering: Spec-Driven Development, MCP servers, Context Engineering and team training
+- 🏦 Background in investments, core banking and port logistics systems
+- 🎓 B.Sc. in Computer Science, Universidade Católica de Santos. I also contributed to the backend of [Restaurante Escola](https://github.com/Restaurante-Escola)
+- 🎸 Musician in my spare time
 
-<p align="left" margin-left="10px"> 
+### Tech stack
 
-- 💻 Trabalho como Analista Pleno de Desenvolvimento de Software na Dimensa.
-- 👨‍💻 No momento estou estudando a formação de Engenharia de Software na Alura.
-- 📘 Participei do desenvolvimento backend do [Restaurante Escola](https://github.com/Restaurante-Escola) durante minha graduação.
-- 🎓 Formado em Ciência da Computação - Unisantos.
+| Area | Technologies |
+|---|---|
+| Backend | Java, Spring (Boot, MVC, Data, Security), JPA/Hibernate, Kafka, REST APIs, Node.js, Python |
+| Frontend | Angular |
+| Databases | Oracle, SQL Server |
+| AI | Claude Code, GitHub Copilot, GitHub Spec Kit, MCP |
+| Testing and delivery | JUnit 5, Mockito, Docker, Jenkins, CI/CD |
 
+### 🇧🇷 Em português
 
-<br>
+Engenheiro de Software Sênior na Evertec, na área de Fundos e Investimentos. Desenvolvo microsserviços, APIs e integrações críticas com Java, Spring Boot, Kafka e Angular, e lidero uma iniciativa de IA aplicada ao desenvolvimento de software.
 
-### Skills:
+### Contact
 
-<p align="left" margin-left="30px">
-  
-- 🧩 Minha Stack: <strong> Full Stack Java, BackEnd, Spring, API Rest, SQL, Kafka, Git, HTML e CSS.</strong> <br>
-- ⚙ Conhecimento em Tecnologias como: <strong> Maven, JUnit, Bootstrap, JWT, entre outras.</strong> <br>
-- 🛢 Conhecimento em Banco de Dados: <strong>MySQL</strong> e <strong>SQL Server</strong>.<br>
-- 🛠 Conhecimento em Framework: <strong> Spring Framework, Spring Boot, Spring Data, Spring MVC, Spring Security, JavaFX, JSP, JSF, Hibernate, Selenium, Kafka, Mockito, JPA, entre outros.</strong> <br>
-- 🧩 Utilização de boas práticas: <strong>Clean Code, Design Patterns, SOLID, TDD, BDD, MVC, Injeção de dependencia, Autenticação JWT ,POO, Code Review, entre outras.</strong>
-</p>
-
-<br/>
-<br/>
-
-<h2 align = "left"> </h2> 
-
-
-### Estatísticas:
-
-<p align="left"> 
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=GabrielRomanoo&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=58aa6ff&icon_color=1f6feb&text_color=c3d1d9&bg_color=22272e" />
-   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielRomanoo&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=58aa6ff&icon_color=1f6feb&text_color=c3d1d9&bg_color=22272e&layout=compact" />
-</p>
-
-
-<h2 align = "left"> </h2> 
-
-
-### Contato:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/gabriel-romano-pereira/" rel="nofollow">
-    <img src="https://img.shields.io/badge/-Gabriel%20Romano-6633cc?style=flat-square&amp;logo=Linkedin&amp;logoColor=white&amp;link=https://www.linkedin.com/in/gabriel-romano-pereira/" style="max-width:100%;">
-  </a>
-</p>
-
+[LinkedIn](https://www.linkedin.com/in/gabriel-romano-pereira/)
